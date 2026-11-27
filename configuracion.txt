@@ -33,8 +33,8 @@ LOCAL_MODELO =
 # es-ES-XimenaNeural (mujer, España)        es-ES-AlvaroNeural (hombre, España)
 # Velocidad: -15% más lento ... +10% más rápido.  Tono: -10Hz más grave ... +10Hz más agudo.
 VOZ = es-MX-DaliaNeural
-VELOCIDAD = +0%
-TONO = +0Hz
+VELOCIDAD = -5%
+TONO = -2Hz
 
 # ---- Qué responde el personaje ----
 # Siempre agradece regalos. Esto es lo opcional:
